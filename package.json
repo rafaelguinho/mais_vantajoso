@@ -33,7 +33,7 @@
   "devDependencies": {
     "ava": "^2.4.0",
     "esm": "^3.2.25",
-    "mocha": "^6.2.2"
+    "mocha": "^11.7.5"
   },
   "ava": {
     "require": [
